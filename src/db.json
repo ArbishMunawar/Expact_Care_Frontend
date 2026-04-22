@@ -1,0 +1,114 @@
+{
+  "success": true,
+  "testimonials": [
+    {
+      "_id": "69e22f5ff7c7e8a11056c016",
+      "patientId": {
+        "_id": "69cb5cf9575ec3c85d94d43d",
+        "profilePic": "https://helantra.s3.eu-north-1.amazonaws.com/profiles%2F1776136769328-6f56e7facf17.jpg",
+        "fullName": "ahmadd nadeemm",
+        "phone": "034285731544444444",
+        "email": "ahmad031565@gmail.com",
+        "address": "ali town lahoreeeeeeeeeee"
+      },
+      "appointmentId": "69dce2b8b53e13953b539be8",
+      "rating": 5,
+      "review": "Excellent experience—everything was explained clearly and with care.\nHighly satisfied with the consultation and support provided.",
+      "createdAt": "2026-04-17T13:02:23.610Z",
+      "updatedAt": "2026-04-17T13:02:23.610Z",
+      "__v": 0
+    },
+    {
+      "_id": "69ddf0229006a6bf5e7d5e84",
+      "patientId": {
+        "_id": "69cb5cf9575ec3c85d94d43d",
+        "profilePic": "https://helantra.s3.eu-north-1.amazonaws.com/profiles%2F1776136769328-6f56e7facf17.jpg",
+        "fullName": "ahmadd nadeemm",
+        "phone": "034285731544444444",
+        "email": "ahmad031565@gmail.com",
+        "address": "ali town lahoreeeeeeeeeee"
+      },
+      "appointmentId": "69dc8ef81c89ccf51d58d52b",
+      "rating": 5,
+      "review": "Quia et minim enim p",
+      "createdAt": "2026-04-14T07:43:30.818Z",
+      "updatedAt": "2026-04-14T07:43:30.818Z",
+      "__v": 0
+    },
+    {
+      "_id": "69ddf08f9006a6bf5e7d5eb4",
+      "patientId": {
+        "_id": "69cb5cf9575ec3c85d94d43d",
+        "profilePic": "https://helantra.s3.eu-north-1.amazonaws.com/profiles%2F1776136769328-6f56e7facf17.jpg",
+        "fullName": "ahmadd nadeemm",
+        "phone": "034285731544444444",
+        "email": "ahmad031565@gmail.com",
+        "address": "ali town lahoreeeeeeeeeee"
+      },
+      "appointmentId": "69db9704fb3b9b1027e16f4b",
+      "rating": 2,
+      "review": "Qui ullamco dolorem",
+      "createdAt": "2026-04-14T07:45:19.247Z",
+      "updatedAt": "2026-04-14T07:45:19.247Z",
+      "__v": 0
+    }
+  ]
+,
+
+  "faq": [
+    {
+      "_id": "69dcd7ec2d622a027a3e29f6",
+      "question": "Et ullamco consequun",
+      "answer": "Ex tenetur fugiat ammmm",
+      "isActive": true,
+      "createdAt": "2026-04-13T11:47:56.800Z",
+      "updatedAt": "2026-04-13T11:48:15.033Z",
+      "__v": 0
+    },
+    {
+      "_id": "69dcd7dc2d622a027a3e29ef",
+      "question": "Voluptatum atque exp",
+      "answer": "Culpa esse dicta ape",
+      "isActive": true,
+      "createdAt": "2026-04-13T11:47:40.757Z",
+      "updatedAt": "2026-04-13T11:47:40.757Z",
+      "__v": 0
+    },
+    {
+      "_id": "69cf575704e0089861d0b450",
+      "question": "How do I log into my account?",
+      "answer": "We offer a variety of options to help you log into your account.  Options include traditional username and password, Google ID, or Apple ID.  Please follow the appropriate steps below based on your preferred login method. App Access the Hims or Hers app on your mobile device. Locate and tap the \"Log in\" button at the bottom of the screen.\n",
+      "isActive": true,
+      "createdAt": "2026-04-03T05:59:51.677Z",
+      "updatedAt": "2026-04-03T06:30:58.618Z",
+      "__v": 0
+    },
+    {
+      "_id": "69cf574c04e0089861d0b44d",
+      "question": "How do I reset my password?",
+      "answer": "To reset your password, please follow the steps outlined below: Access the log in button. App: locate it at the bottom of the home screen upon initial open. Website: you can find it in the top right corner of the home page. Find the option \"Forgot your password?\" below the empty text fields and click on it to proceed. Enter the email addre... continue reading\n",
+      "isActive": true,
+      "createdAt": "2026-04-03T05:59:40.781Z",
+      "updatedAt": "2026-04-03T06:31:28.198Z",
+      "__v": 0
+    },
+    {
+      "_id": "69ca5f7359241cd848367d5e",
+      "question": "Eius alias assumenda",
+      "answer": "Quia enim sunt sint ",
+      "isActive": true,
+      "createdAt": "2026-03-30T11:33:07.643Z",
+      "updatedAt": "2026-04-02T12:15:14.374Z",
+      "__v": 0
+    },
+    {
+      "_id": "69ca5eed59241cd848367d52",
+      "question": "Vel veritatis sit e",
+      "answer": "Voluptas voluptas ev",
+      "isActive": true,
+      "createdAt": "2026-03-30T11:30:53.790Z",
+      "updatedAt": "2026-03-30T11:30:53.790Z",
+      "__v": 0
+    }
+  ]
+}
